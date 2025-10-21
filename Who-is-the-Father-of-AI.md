@@ -1,2 +1,0 @@
-Father of AI: John McCarthy
-When we talk about the "father of Artificial Intelligence," one name comes to mind—John McCarthy. He is often considered the real founder of AI due to his notable work in the 1950s. In 1955, he actually coined the term "Artificial Intelligence".
