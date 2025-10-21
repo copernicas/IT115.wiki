@@ -1,5 +1,8 @@
 Table of Contents
+
 [AI and the future of Tech](https://github.com/copernicas/IT115/wiki/AI-and-the-future-of-Tech)
+
+[What is AI](https://github.com/copernicas/IT115/wiki/What-is-AI)
 
 
 Welcome to the IT115 wiki!
