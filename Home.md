@@ -5,7 +5,7 @@ A collaborative wiki project for IT115 focused on Artificial Intelligence. This 
 Table of Contents:    
 Robert - [AI and the future of Tech](https://github.com/copernicas/IT115/wiki/AI-and-the-future-of-Tech)    
 Zousitch - [What is AI](https://github.com/copernicas/IT115/wiki/What-is-AI)   
-Sandy -   
+Sandy - [Who is the Father of AI](https://github.com/copernicas/IT115/wiki/Who-is-the-Father-of-AI)     
 Ro -   
 Jarmejenique -   
 
